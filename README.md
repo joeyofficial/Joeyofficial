@@ -1,163 +1,206 @@
-
 # Hi, I'm Joseph
 
-<a href="www.linkedin.com/in/joseph-owusu-0070a9232">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="INSERT_YOUR_GITHUB_URL_HERE">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+**Cyber Security & Digital Forensics Student | Aspiring Cybersecurity Consultant | Technology & Media Enthusiast**
 
-## About Me
+<p>
+  <a href="https://www.linkedin.com/in/joseph-owusu-0070a9232/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="INSERT_YOUR_GITHUB_PROFILE_URL">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
-I'm a Cyber Security & Digital Forensics student at Kingston University, with a strong interest in cybersecurity, ethical hacking, vulnerability assessment and security automation.
+##  About Me
 
-I enjoy exploring how technology works, understanding security vulnerabilities and developing practical solutions to real-world technical problems.
+I'm a Cyber Security & Digital Forensics student at **Kingston University**, passionate about technology, information security and solving complex technical problems.
 
-My interests include penetration testing, web application security, network security, digital forensics and the use of Artificial Intelligence to improve cybersecurity.
+My primary focus is cybersecurity, with particular interests in security consulting, penetration testing, vulnerability assessment, network security, digital forensics and security infrastructure.
 
-Alongside cybersecurity, I have experience in web development, digital media, video production and live streaming technology. I enjoy working with different technologies and continuously developing my technical skills.
+I enjoy understanding how systems work, identifying security weaknesses and exploring practical ways to strengthen digital environments. I'm particularly interested in how automation, emerging technologies and artificial intelligence can contribute to improving cybersecurity.
 
-I'm currently focused on building practical cybersecurity experience through academic projects, independent learning and hands-on experimentation.
+Beyond cybersecurity, I have a strong professional background in media production and technical operations, including professional photography, videography, event recording and live streaming. My experience working with professional camera systems, production equipment and broadcasting workflows has given me a broader understanding of technology and technical problem-solving.
 
-## 🎯 Career Objective
+I'm a continuous learner who enjoys experimenting with technologies, building practical projects and expanding my knowledge through independent research, university studies and hands-on labs.
 
-My goal is to build a career in cybersecurity, specialising in ethical hacking, penetration testing and vulnerability assessment.
+## 🎯 Career Interests & Objectives
 
-I'm particularly interested in understanding how vulnerabilities are discovered, exploited and mitigated, as well as exploring how automation and AI can make security testing more efficient.
+My long-term career ambition is to become a **Cybersecurity Consultant**, helping organisations understand their security risks, assess their infrastructure and implement effective security solutions.
 
-I'm actively developing my technical knowledge and building practical projects to prepare for entry-level cybersecurity opportunities.
+I'm particularly interested in developing expertise in:
 
-## 🛠️ Skills & Areas of Development
+- Cybersecurity Consulting & Security Assessments
+- Penetration Testing & Ethical Hacking
+- Vulnerability Assessment & Management
+- Network & Infrastructure Security
+- Web Application Security
+- Digital Forensics & Incident Investigation
+- Security Automation & AI-Assisted Security
+- Information Security & Risk Management
+- Security Architecture and Defensive Security
+- AI Security
 
-| Skill / Area | Experience / Associated Project |
-|---|---|
-| Python Programming | Learning and developing security automation scripts |
-| Flask Development | Developing a Flask-based cybersecurity tool |
-| Vulnerability Assessment | Final Year Project – Vulnerability Scanning Tool |
-| Web Application Security | Researching client-side browser storage vulnerabilities |
-| Network Security | Academic networking studies and practical learning |
-| Security Automation | Developing automated security assessment workflows |
-| API Integration | Exploring Gemini API integration for security analysis |
-| HTML & CSS | Previous front-end web development experience |
-| Digital Forensics | University coursework and independent learning |
+I'm focused on developing both the technical and analytical skills required to assess security environments, identify vulnerabilities and recommend appropriate security improvements.
 
-## 💻 Tools & Technologies
+## 🛠️ Technical Skills & Technologies
 
 ### Programming & Development
-<div>
+
+<p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</div>
+</p>
 
 ### Cybersecurity & Networking
-<div>
+
+<p>
   <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
+  <img src="https://img.shields.io/badge/pfSense-212121?style=for-the-badge&logo=pfsense&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-049FD9?style=for-the-badge&logo=cisco&logoColor=white" />
   <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
   <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" />
-</div>
+  <img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white" />
+</p>
+
+### Virtualisation, Containers & Infrastructure
+
+<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/pfSense-212121?style=for-the-badge&logo=pfsense&logoColor=white" />
+</p>
 
 ### AI & Automation
-<div>
+
+<p>
   <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
   <img src="https://img.shields.io/badge/Python_Automation-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-</div>
+</p>
 
-### Media & Technical Production
-<div>
-  <img src="https://img.shields.io/badge/DaVinci_Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white" />
-  <img src="https://img.shields.io/badge/OBS_Studio-302E31?style=for-the-badge&logo=obsstudio&logoColor=white" />
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
-</div>
+*These technologies represent a combination of existing experience, practical familiarity and ongoing learning. I'm continuously developing my proficiency through practical projects and experimentation.*
 
-*Some technologies above are currently being explored or developed through coursework and personal projects.*
+## 🚀 Featured Projects
 
-## 🚀 Projects
+### 1. Automated Cybersecurity Vulnerability Assessment Tool
+**Status: In Development | Final Year Project**
 
-### 1. Flask-Based Cybersecurity Vulnerability Assessment Tool
-**Status: In Development**
+Developing a web-based cybersecurity tool using Python and Flask, with the aim of automating aspects of vulnerability assessment.
 
-My Final Year University Project.
+**Planned technologies and functionality:**
+- Python and Flask for application development.
+- OWASP ZAP integration for security scanning.
+- Automated collection and presentation of security findings.
+- Google Gemini API integration for AI-assisted analysis.
+- Prioritisation of findings and security recommendations.
+- A focus on evaluating and analysing client-side browser storage vulnerabilities.
 
-The aim is to develop a web-based cybersecurity tool using Python and Flask to automate aspects of vulnerability assessment.
+The project explores how security testing, automation and AI-assisted analysis can be combined into a practical cybersecurity application.
 
-The planned system includes:
-- A Flask-based web interface.
-- Integration with OWASP ZAP for security scanning.
-- Automated collection and presentation of scan results.
-- Gemini API integration to assist with analysing and prioritising findings.
-- Security recommendations to help users understand and address identified vulnerabilities.
-
-The project focuses on evaluating and analysing vulnerabilities associated with client-side browser storage.
-
-[View Project – INSERT GITHUB REPOSITORY LINK]
+[View Repository – INSERT LINK]
 
 ### 2. Personal Cybersecurity Home Lab
-**Status: Planned**
+**Status: Developing**
 
-Building a personal cybersecurity lab to develop practical skills outside university.
+Building a personal lab environment to improve my practical understanding of cybersecurity, networking and infrastructure security.
 
 Areas of interest include:
-- Linux-based security environments.
-- Network scanning and reconnaissance.
-- Vulnerability assessment.
-- Web application security testing.
-- Penetration testing in controlled environments.
-- Security monitoring and analysis.
+- Linux environments using Ubuntu and Kali Linux.
+- pfSense firewall configuration and network management.
+- Docker and containerised environments.
+- Network segmentation and infrastructure security.
+- Vulnerability assessment and penetration testing.
+- Practical experimentation in isolated environments.
 
-[View Project – INSERT GITHUB REPOSITORY LINK]
+[View Repository – INSERT LINK]
 
 ### 3. Web Development Projects
-Previous experience developing front-end websites, landing pages, forms and email templates using HTML and CSS.
 
-[View Projects – INSERT GITHUB REPOSITORY LINK]
+Previous front-end development experience involving website landing pages, forms, email templates and web-based interfaces using HTML and CSS.
+
+[View Repository – INSERT LINK]
 
 ## 🎓 Education
 
 **Kingston University**
 
-BSc (Hons) Cyber Security & Digital Forensics
-
+BSc (Hons) Cyber Security & Digital Forensics  
 2024 – Present
 
-Areas of study and interest:
-- Cybersecurity
+Areas of academic and professional interest:
+- Cybersecurity and Information Security
 - Digital Forensics
 - Computer Networking
-- Information Security
 - Vulnerability Assessment
+- Network and Infrastructure Security
 
 ## 📜 Certifications
 
-**Currently developing my cybersecurity knowledge and working towards industry-recognised certifications.**
+- **Cisco Networking Academy – Introduction to Cybersecurity**
 
-- No professional cybersecurity certifications claimed yet.
-- Level 2 Digital Marketing Certificate.
+More certifications and professional development opportunities to come as I continue progressing in cybersecurity.
 
-## 📚 Currently Learning
+## 📚 Currently Learning & Exploring
 
-- Python for cybersecurity.
+I'm committed to continuously developing my technical knowledge through practical learning and independent research.
+
+My current learning interests include:
+
+- Docker and containerisation.
+- Python programming for cybersecurity.
 - Flask application development.
-- Web application vulnerability assessment.
-- OWASP ZAP and security testing.
+- Ubuntu and Linux administration.
+- pfSense firewall and network configuration.
+- Web application security testing.
+- OWASP security testing methodologies.
 - Client-side browser storage security.
-- API integration and AI-assisted security analysis.
-- Practical penetration testing and ethical hacking.
-- Linux and network security.
+- AI integration in cybersecurity.
+- MATLAB.
+- Practical cybersecurity labs and challenges through TryHackMe.
+- Networking and infrastructure security using Cisco Packet Tracer.
 
-## 🤝 Connect With Me
+## 🎥 Media Production & Technical Experience
 
-I'm always interested in connecting with people in cybersecurity, technology and digital innovation.
+Outside cybersecurity, I have a strong professional background in media production, photography, videography and live event broadcasting.
 
-Whether it's discussing cybersecurity projects, sharing knowledge or exploring new technologies, feel free to connect.
+My experience includes working with professional camera equipment and production systems across different events and environments.
 
-- LinkedIn: INSERT YOUR LINKEDIN URL
+**Areas of experience:**
+- Professional Photography & Videography
+- Professional Camera Operation
+- Live Event Streaming & Broadcasting
+- Multi-Camera Production
+- Event Recording & Video Production
+- Video Editing & Post-Production
+- Audio and Video Production Workflows
+- Live Production Systems and Equipment
+
+**Tools & Platforms:**
+
+<p>
+  <img src="https://img.shields.io/badge/DaVinci_Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white" />
+  <img src="https://img.shields.io/badge/OBS_Studio-302E31?style=for-the-badge&logo=obsstudio&logoColor=white" />
+  <img src="https://img.shields.io/badge/ATEM_Production-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
+</p>
+
+I also have experience coordinating media and technical operations in live event environments, bringing together cameras, streaming software, audio systems and production workflows.
+
+Although cybersecurity is my primary professional direction, media production remains an important part of my technical background.
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with cybersecurity professionals, technology enthusiasts, developers and people working across the wider technology industry.
+
+I'm open to learning opportunities, technical discussions, collaborations and opportunities to contribute to meaningful projects.
+
+- **LinkedIn:** https://www.linkedin.com/in/joseph-owusu-0070a9232/
+- **Email:** Joseph1221gh@gmail.com
 
 ---
 
- *Always learning. Always building. Always exploring.*
+*Building knowledge. Developing skills. Creating solutions. Always learning.*
