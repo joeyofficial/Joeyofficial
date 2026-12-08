@@ -1,60 +1,163 @@
-# Hello, I'm Joseph
-<a href="https://linkedin.com/in/joseph-owusu-0070a9232"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-[Brief Introduction - Remove this afterwards]
+# Hi, I'm Joseph
 
-I am a recent graduate with a profound interest in technology and a dedication to solving complex problems.
+<a href="www.linkedin.com/in/joseph-owusu-0070a9232">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="INSERT_YOUR_GITHUB_URL_HERE">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-## Objective
-[Provide Objective - Remove this afterwards]]
+## About Me
 
-My journey in computer science has led me to develop a passion for cybersecurity, and I am now eager to transition into this field, specifically aiming to join a Security Operations Center (SOC) as a Tier 1 Analyst.
+I'm a Cyber Security & Digital Forensics student at Kingston University, with a strong interest in cybersecurity, ethical hacking, vulnerability assessment and security automation.
 
-## Skills
-[Provide skills and associated project. Make sure to hyperlink the project - Remove this afterwards]]
+I enjoy exploring how technology works, understanding security vulnerabilities and developing practical solutions to real-world technical problems.
 
-| Skill                                         | Associated Project         |
-|-----------------------------------------------|----------------------------|
-| SIEM Implementation and Log Analysis          | <a href="https://google.com">Detection Lab</a>|
-| Network Traffic Monitoring and Attack Detection | <a href="https://google.com">Detection Lab</a>|
-| Security Automation with Shuffle SOAR         | SOC Automation Lab|
-| Incident Response Planning and Execution      | SOC Automation Lab|
-| Case Management with TheHive                  | SOC Automation Lab|
-| Scripting and Automation for Threat Mitigation | SOC Automation Lab|
+My interests include penetration testing, web application security, network security, digital forensics and the use of Artificial Intelligence to improve cybersecurity.
 
-## Tools
-[Provide tools and break them down into categories. Use ChatGPT to help create the link - Remove this afterwards]]
+Alongside cybersecurity, I have experience in web development, digital media, video production and live streaming technology. I enjoy working with different technologies and continuously developing my technical skills.
 
-### Network
+I'm currently focused on building practical cybersecurity experience through academic projects, independent learning and hands-on experimentation.
+
+## 🎯 Career Objective
+
+My goal is to build a career in cybersecurity, specialising in ethical hacking, penetration testing and vulnerability assessment.
+
+I'm particularly interested in understanding how vulnerabilities are discovered, exploited and mitigated, as well as exploring how automation and AI can make security testing more efficient.
+
+I'm actively developing my technical knowledge and building practical projects to prepare for entry-level cybersecurity opportunities.
+
+## 🛠️ Skills & Areas of Development
+
+| Skill / Area | Experience / Associated Project |
+|---|---|
+| Python Programming | Learning and developing security automation scripts |
+| Flask Development | Developing a Flask-based cybersecurity tool |
+| Vulnerability Assessment | Final Year Project – Vulnerability Scanning Tool |
+| Web Application Security | Researching client-side browser storage vulnerabilities |
+| Network Security | Academic networking studies and practical learning |
+| Security Automation | Developing automated security assessment workflows |
+| API Integration | Exploring Gemini API integration for security analysis |
+| HTML & CSS | Previous front-end web development experience |
+| Digital Forensics | University coursework and independent learning |
+
+## 💻 Tools & Technologies
+
+### Programming & Development
 <div>
-    <img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Suricata-EF3B2D?&style=for-the-badge&logo=Suricata&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Zeek-777BB4?&style=for-the-badge&logo=Zeek&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </div>
 
-### Endpoint
+### Cybersecurity & Networking
 <div>
-    <img src="https://img.shields.io/badge/-Microsoft_Defender_for_Endpoint-00A4EF?&style=for-the-badge&logo=Microsoft&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Velociraptor-4B275F?&style=for-the-badge&logo=Velociraptor&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" />
 </div>
 
-### SIEM
+### AI & Automation
 <div>
-    <img src="https://img.shields.io/badge/-Microsoft_Sentinel-0078D4?&style=for-the-badge&logo=Microsoft&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Splunk-000000?&style=for-the-badge&logo=Splunk&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Elastic-005571?&style=for-the-badge&logo=Elastic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python_Automation-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 </div>
 
-## Certifications
-[Provide certifications that you have obtained. Use ChatGPT to help create the link - Remove this afterwards]]
+### Media & Technical Production
 <div>
-<img src="https://img.shields.io/badge/-Security%2B-FF0000?&style=for-the-badge&logo=CompTIA&logoColor=white" />
-<img src="https://img.shields.io/badge/-Network%2B-007ACC?&style=for-the-badge&logo=CompTIA&logoColor=white" />
-<img src="https://img.shields.io/badge/-A%2B-4D4D4D?&style=for-the-badge&logo=CompTIA&logoColor=white" />
-<img src="https://img.shields.io/badge/-CDSA-006400?&style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/-CCD-000080?&style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/DaVinci_Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white" />
+  <img src="https://img.shields.io/badge/OBS_Studio-302E31?style=for-the-badge&logo=obsstudio&logoColor=white" />
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
 </div>
 
-## Projects
-- Detection Lab
-- SOC Automation Project
+*Some technologies above are currently being explored or developed through coursework and personal projects.*
+
+## 🚀 Projects
+
+### 1. Flask-Based Cybersecurity Vulnerability Assessment Tool
+**Status: In Development**
+
+My Final Year University Project.
+
+The aim is to develop a web-based cybersecurity tool using Python and Flask to automate aspects of vulnerability assessment.
+
+The planned system includes:
+- A Flask-based web interface.
+- Integration with OWASP ZAP for security scanning.
+- Automated collection and presentation of scan results.
+- Gemini API integration to assist with analysing and prioritising findings.
+- Security recommendations to help users understand and address identified vulnerabilities.
+
+The project focuses on evaluating and analysing vulnerabilities associated with client-side browser storage.
+
+[View Project – INSERT GITHUB REPOSITORY LINK]
+
+### 2. Personal Cybersecurity Home Lab
+**Status: Planned**
+
+Building a personal cybersecurity lab to develop practical skills outside university.
+
+Areas of interest include:
+- Linux-based security environments.
+- Network scanning and reconnaissance.
+- Vulnerability assessment.
+- Web application security testing.
+- Penetration testing in controlled environments.
+- Security monitoring and analysis.
+
+[View Project – INSERT GITHUB REPOSITORY LINK]
+
+### 3. Web Development Projects
+Previous experience developing front-end websites, landing pages, forms and email templates using HTML and CSS.
+
+[View Projects – INSERT GITHUB REPOSITORY LINK]
+
+## 🎓 Education
+
+**Kingston University**
+
+BSc (Hons) Cyber Security & Digital Forensics
+
+2024 – Present
+
+Areas of study and interest:
+- Cybersecurity
+- Digital Forensics
+- Computer Networking
+- Information Security
+- Vulnerability Assessment
+
+## 📜 Certifications
+
+**Currently developing my cybersecurity knowledge and working towards industry-recognised certifications.**
+
+- No professional cybersecurity certifications claimed yet.
+- Level 2 Digital Marketing Certificate.
+
+## 📚 Currently Learning
+
+- Python for cybersecurity.
+- Flask application development.
+- Web application vulnerability assessment.
+- OWASP ZAP and security testing.
+- Client-side browser storage security.
+- API integration and AI-assisted security analysis.
+- Practical penetration testing and ethical hacking.
+- Linux and network security.
+
+## 🤝 Connect With Me
+
+I'm always interested in connecting with people in cybersecurity, technology and digital innovation.
+
+Whether it's discussing cybersecurity projects, sharing knowledge or exploring new technologies, feel free to connect.
+
+- LinkedIn: INSERT YOUR LINKEDIN URL
+
+---
+
+ *Always learning. Always building. Always exploring.*
